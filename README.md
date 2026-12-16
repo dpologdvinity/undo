@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/dpologdvinity/undo/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/dpologdvinity/undo/actions/workflows/ci.yml)
 [![Release build](https://github.com/dpologdvinity/undo/actions/workflows/release.yml/badge.svg)](https://github.com/dpologdvinity/undo/actions/workflows/release.yml)
+[![codecov](https://codecov.io/gh/dpologdvinity/undo/graph/badge.svg?token=VRJEKZ9EYB)](https://codecov.io/gh/dpologdvinity/undo)
 [![Latest release](https://img.shields.io/github/v/release/dpologdvinity/undo)](https://github.com/dpologdvinity/undo/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/undo-cli)](https://crates.io/crates/undo-cli)
 [![Rust 1.89+](https://img.shields.io/badge/Rust-1.89%2B-orange?logo=rust)](Cargo.toml)
